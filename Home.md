@@ -1,3 +1,5 @@
 ## Image
-[cnn](cnn)
-[autoencoder](autoencoder)
+
+- [cnn](cnn)
+- [autoencoder](autoencoder)
+
